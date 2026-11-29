@@ -24,11 +24,12 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
 
   <p align="center">
   <a href="https://shrimpotheangryshrimp.straw.page/">
-    <img src="Başlıksız1_20261129173304.png" width="120">
+    <img src="Başlıksız1_20261129173304.png" width="80">
   </a>
-</p>
-<a href="https://shrimpotheangryshrimp.straw.page/">
-    <img src="Başlıksız1_20261129174210.png" width="120">
+</p> 
+<p align="center">
+  <a href="https://shrimpotheangryshrimp.straw.page/">
+    <img src="Başlıksız1_20261129174210.png" width="100">
   </a>
 </p> 
   <br clear="left">
