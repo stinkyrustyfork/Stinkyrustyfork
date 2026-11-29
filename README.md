@@ -26,6 +26,10 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
   <a href="https://shrimpotheangryshrimp.straw.page/">
     <img src="Başlıksız1_20261129173304.png" width="120">
   </a>
+</p>
+<a href="https://shrimpotheangryshrimp.straw.page/">
+    <img src="Başlıksız1_20261129174210.png" width="120">
+  </a>
 </p> 
   <br clear="left">
 </p>
