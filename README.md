@@ -23,12 +23,17 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
   ${{\color{#F66F3F} Doubles}}$ ${{\color{#D83C3C} IWCUF}}$
 
   
-<p align="center">
-  <a href="https://shrimpotheangryshrimp.straw.page/">
-    <img src="./Başlıksız1_20261129173304.png" width="120">
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://angryshrimpbitch.atabook.org/">
-    <img src="./Başlıksız1_20261129174210.png" width="120">
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://shrimpotheangryshrimp.straw.page/">
+        <img src="./Başlıksız1_20261129173304.png" width="120">
+      </a>
+    </td>
+    <td>
+      <a href="https://angryshrimpbitch.atabook.org/">
+        <img src="./Başlıksız1_20261129174210.png" width="120">
+      </a>
+    </td>
+  </tr>
+</table>
