@@ -22,18 +22,13 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
   <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20" alt="App Demo">
   ${{\color{#F66F3F} Doubles}}$ ${{\color{#D83C3C} IWCUF}}$
 
-  <p align="center">
-  <a href="https://shrimpotheangryshrimp.straw.page/">
-    <img src="Başlıksız1_20261129174210.png" width="100">
-  </a>
-  &nbsp;&nbsp;
   
-  <p align="center">
-    <a href="https://angryshrimpbitch.atabook.org/">
-    <img src="Başlıksız1_20261129173304.png" width="100">
+<p align="center">
+  <a href="https://shrimpotheangryshrimp.straw.page/">
+    <img src="./Başlıksız1_20261129173304.png" width="120">
   </a>
-</p>
-<p align="center"> 
-  ${{\color{#F66F3F} StrawPage}}$ ${{\color{#D83C3C} Ata}}$
-  <br clear="left">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://angryshrimpbitch.atabook.org/">
+    <img src="./Başlıksız1_20261129174210.png" width="120">
+  </a>
 </p>
