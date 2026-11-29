@@ -8,7 +8,7 @@
 
   <p align="Center">
 <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20" alt="App Demo">
-  ${{\color{#FF7429} Doubles⠀ IWCUF}}$
+  ${{\color{#F66F3F} Doubles}}$ ${{\color{#D83C3C} IWCUF}}$
     
   <br clear="left">
 </p>
