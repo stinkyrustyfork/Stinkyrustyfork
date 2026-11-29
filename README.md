@@ -6,10 +6,9 @@
 
   <br><br><br><br>
 
-  <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20"> 
-  
-
+  <p align="Center">
+<img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20" alt="App Demo">
+  ${{\color{#FABC86} basic info alalla}}$
+    
   <br clear="left">
 </p>
-
-
