@@ -37,3 +37,7 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
     </td>
   </tr>
 </table>
+
+${{\color{#F66F3F} Straw}}$ ${{\color{#D83C3C} Ata}}$
+
+
