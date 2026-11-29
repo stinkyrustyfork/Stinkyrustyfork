@@ -16,7 +16,7 @@ ${{\color{#FF7429} STINKY/THESEUS}}$
    <p align="center">
   
   <img src="https://pixels.crd.co/assets/images/gallery05/0e897ba9.gif?v=29416114" width="20" alt="App Demo">
-  ${{\color{#FABC86} UNDER}}$ ${{\color{#F66F3F} 15}}$ ${{\color{#D83C3C} DNI}}$
+  ${{\color{#FFB289} UNDER}}$ ${{\color{#F66F3F} 15}}$ ${{\color{#D83C3C} DNI}}$
 
 <p align="center">
   <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20" alt="App Demo">
