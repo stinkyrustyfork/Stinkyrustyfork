@@ -6,9 +6,7 @@
 
   <br><br><br><br>
 
-  <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="80">
-
-  basic info oh ywaa
+  <img src="https://pixels.crd.co/assets/images/gallery33/c4a53200.gif?v=29416114" width="20"> basic info oh ywaa
 
   <br clear="left">
 </p>
